@@ -1,0 +1,26 @@
+:host {
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    min-height: 100Vh;    
+    font-family: sans-serif;
+}
+
+.container { 
+    border: 1px solid black; 
+    padding: 20px; 
+    width: 300px; 
+    background: rgb(255, 255, 255); 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+}
+
+.task { 
+    display: flex; 
+    justify-content: space-between; 
+    margin-bottom: 5px; 
+}
+
+.done { 
+    text-decoration: line-through; 
+    color: rgb(0, 0, 0); 
+} 

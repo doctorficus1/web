@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Список задач</title>
+</head>
+<body>
+
+    <template id="task-template">
+        <link rel="stylesheet" href="test.css">
+        <div class="container">
+            <h3>Cписок задач</h3>
+            <div class="input-group">
+                <input type="text" id="input">
+                <button id="add">Добавить</button>
+            </div>
+            <ul id="list"></ul>
+        </div>
+
+        <template id="item-template">
+            <li class="task">
+                <span>
+                    <input type="checkbox">
+                    <label></label>
+                </span>
+                <button class="del">Удалить</button>
+            </li>
+        </template>
+    </template>
+
+    <test-something></test-something>
+
+    <script src="testx.js"></script>
+</body>
+</html>
